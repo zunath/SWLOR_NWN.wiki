@@ -2,39 +2,39 @@ The required hakpak files can be downloaded using the links below. If you just w
 
 You only need these if you plan on building content in the toolset.
 
-**swlor_2da**: https**://www.dropbox.com/s/x4ew549lrnavmek/**swlor_2da.rar?dl=1
+**swlor_2da**: https://www.dropbox.com/s/x4ew549lrnavmek/swlor_2da.rar?dl=1
 
-**swlor_dds**: https**://www.dropbox.com/s/pf82rvc951qpbxj/**swlor_dds.rar?dl=1
+**swlor_dds**: https://www.dropbox.com/s/pf82rvc951qpbxj/swlor_dds.rar?dl=1
 
-**swlor_dwk**: https**://www.dropbox.com/s/wjvr4udvj884e03/**swlor_dwk.rar?dl=1
+**swlor_dwk**: https://www.dropbox.com/s/wjvr4udvj884e03/swlor_dwk.rar?dl=1
 
-**swlor_ini**: https**://www.dropbox.com/s/rk1q10w9fjz3hd2/**swlor_ini.rar?dl=1
+**swlor_ini**: https://www.dropbox.com/s/rk1q10w9fjz3hd2/swlor_ini.rar?dl=1
 
-**swlor_itp**: https**://www.dropbox.com/s/5r3aaceruj8j9ez/**swlor_itp.rar?dl=1
+**swlor_itp**: https://www.dropbox.com/s/5r3aaceruj8j9ez/swlor_itp.rar?dl=1
 
-**swlor_mdl_p**: https**://www.dropbox.com/s/tq47af5jhwnu8ei/**swlor_mdl_p.rar?dl=1
+**swlor_mdl_p**: https://www.dropbox.com/s/tq47af5jhwnu8ei/swlor_mdl_p.rar?dl=1
 
-**swlor_mdl**: https**://www.dropbox.com/s/riyetbxx0t8jpp0/**swlor_mdl.rar?dl=1
+**swlor_mdl**: https://www.dropbox.com/s/riyetbxx0t8jpp0/swlor_mdl.rar?dl=1
 
-**swlor_plt**: https**://www.dropbox.com/s/m3yjbkoig5kbwz9/**swlor_plt.rar?dl=1
+**swlor_plt**: https://www.dropbox.com/s/m3yjbkoig5kbwz9/swlor_plt.rar?dl=1
 
-**swlor_pwk**: https**://www.dropbox.com/s/sh4qvqlgjz6m03c/**swlor_pwk.rar?dl=1
+**swlor_pwk**: https://www.dropbox.com/s/sh4qvqlgjz6m03c/swlor_pwk.rar?dl=1
 
-**swlor_set**: https**://www.dropbox.com/s/1qa01qjsgjgs8bp/**swlor_set.rar?dl=1
+**swlor_set**: https://www.dropbox.com/s/1qa01qjsgjgs8bp/swlor_set.rar?dl=1
 
-**swlor_tga**: https**://www.dropbox.com/s/jbv11cg7l7jpbdw/**swlor_tga.rar?dl=1
+**swlor_tga**: https://www.dropbox.com/s/jbv11cg7l7jpbdw/swlor_tga.rar?dl=1
 
-**swlor_tlk**: https**://www.dropbox.com/s/qwovnmpk34zt7dp/**swlor_tlk.rar?dl=1
+**swlor_tlk**: https://www.dropbox.com/s/qwovnmpk34zt7dp/swlor_tlk.rar?dl=1
 
-**swlor_txi**: https**://www.dropbox.com/s/1zv5hurohswo3k7/**swlor_txi.rar?dl=1
+**swlor_txi**: https://www.dropbox.com/s/1zv5hurohswo3k7/swlor_txi.rar?dl=1
 
-**swlor_utp**: https**://www.dropbox.com/s/c9hdbnz7mio8yir/**swlor_utp.rar?dl=1
+**swlor_utp**: https://www.dropbox.com/s/c9hdbnz7mio8yir/swlor_utp.rar?dl=1
 
-**swlor_wav**: https**://www.dropbox.com/s/kk75rji11ae6l0c/**swlor_wav.rar?dl=1
+**swlor_wav**: https://www.dropbox.com/s/kk75rji11ae6l0c/swlor_wav.rar?dl=1
 
-**swlor_wok**: https**://www.dropbox.com/s/o9grxe5uu95bowu/**swlor_wok.rar?dl=1
+**swlor_wok**: https://www.dropbox.com/s/o9grxe5uu95bowu/swlor_wok.rar?dl=1
 
-**Also required is CEP 2.5 which you can download here**: https**://neverwintervault.org/cep
+**Also required is CEP 2.5 which you can download here**: https://neverwintervault.org/cep
 
 
 Hak files go inside your hak folder. Tlk file goes inside your tlk folder. These are found under "My Documents" on Windows.
