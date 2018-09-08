@@ -38,3 +38,7 @@ You only need these if you plan on building content in the toolset.
 
 
 Hak files go inside your hak folder. Tlk file goes inside your tlk folder. These are found under "My Documents" on Windows.
+
+The base module can be found here: https://github.com/zunath/SWLOR_NWN/raw/master/SWLOR.Game.Server/ServerFiles/Star%20Wars%20LOR.mod
+
+
