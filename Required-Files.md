@@ -8,6 +8,8 @@ You only need these if you plan on building content in the toolset.
 
 **swlor_dwk**: https://www.dropbox.com/s/wjvr4udvj884e03/swlor_dwk.rar?dl=1
 
+**swlor_gui**: https://www.dropbox.com/s/b6igfvhipqpq6hk/swlor_gui.rar?dl=1
+
 **swlor_ini**: https://www.dropbox.com/s/rk1q10w9fjz3hd2/swlor_ini.rar?dl=1
 
 **swlor_itp**: https://www.dropbox.com/s/5r3aaceruj8j9ez/swlor_itp.rar?dl=1
