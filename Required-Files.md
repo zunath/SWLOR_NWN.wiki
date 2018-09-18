@@ -1,3 +1,7 @@
+The latest module and builder module can always be found in the repository, here: https://github.com/zunath/SWLOR_NWN/tree/master/SWLOR.Game.Server/ServerFiles
+
+The builder module is only necessary if you want to build areas. For everything else, just use the regular module.
+
 The required hakpak files can be downloaded using the links below. If you just want to play, you can use the new NWSync feature inside NWN. Simply connect to the server and the files will download automatically.
 
 You only need these if you plan on building content in the toolset.
