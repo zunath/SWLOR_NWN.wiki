@@ -28,6 +28,8 @@ You only need these if you plan on building content in the toolset.
 
 **swlor_set**: https://www.dropbox.com/s/1qa01qjsgjgs8bp/swlor_set.rar?dl=1
 
+**swlor_ssf**: https://www.dropbox.com/s/h3xaeaejs9d7d80/swlor_ssf.rar?dl=1
+
 **swlor_tga**: https://www.dropbox.com/s/jbv11cg7l7jpbdw/swlor_tga.rar?dl=1
 
 **swlor_tlk**: https://www.dropbox.com/s/qwovnmpk34zt7dp/swlor_tlk.rar?dl=1
