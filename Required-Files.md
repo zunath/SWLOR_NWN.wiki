@@ -18,9 +18,9 @@ You only need these if you plan on building content in the toolset.
 
 **swlor_itp**: https://www.dropbox.com/s/5r3aaceruj8j9ez/swlor_itp.rar?dl=1
 
-**swlor_mdl_p**: https://www.dropbox.com/s/tq47af5jhwnu8ei/swlor_mdl_p.rar?dl=1
+**swlor_mdl_p**: https://www.dropbox.com/s/k6pj4n2fyau6cdt/swlor_mdl_p.rar?dl=1
 
-**swlor_mdl**: https://www.dropbox.com/s/riyetbxx0t8jpp0/swlor_mdl.rar?dl=1
+**swlor_mdl**: https://www.dropbox.com/s/a2s4bwaxwcj6gpa/swlor_mdl.rar?dl=1
 
 **swlor_plt**: https://www.dropbox.com/s/m3yjbkoig5kbwz9/swlor_plt.rar?dl=1
 
@@ -32,13 +32,15 @@ You only need these if you plan on building content in the toolset.
 
 **swlor_tga**: https://www.dropbox.com/s/jbv11cg7l7jpbdw/swlor_tga.rar?dl=1
 
+**swlor_tga_ip**: https://www.dropbox.com/s/pldy66gy521lfkk/swlor_tga_ip.rar?dl=1
+
 **swlor_tlk**: https://www.dropbox.com/s/qwovnmpk34zt7dp/swlor_tlk.rar?dl=1
 
 **swlor_txi**: https://www.dropbox.com/s/1zv5hurohswo3k7/swlor_txi.rar?dl=1
 
 **swlor_utp**: https://www.dropbox.com/s/c9hdbnz7mio8yir/swlor_utp.rar?dl=1
 
-**swlor_wav**: https://www.dropbox.com/s/kk75rji11ae6l0c/swlor_wav.rar?dl=1
+**swlor_wav**: https://www.dropbox.com/s/zuf0q973uipkl0x/swlor_wav.rar?dl=1
 
 **swlor_wok**: https://www.dropbox.com/s/o9grxe5uu95bowu/swlor_wok.rar?dl=1
 
