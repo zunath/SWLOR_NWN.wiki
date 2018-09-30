@@ -30,7 +30,7 @@ You only need these if you plan on building content in the toolset.
 
 **swlor_ssf**: https://www.dropbox.com/s/h3xaeaejs9d7d80/swlor_ssf.rar?dl=1
 
-**swlor_tga**: https://www.dropbox.com/s/jbv11cg7l7jpbdw/swlor_tga.rar?dl=1
+**swlor_tga**: https://www.dropbox.com/s/h8aqh5p84uwg4uz/swlor_tga.rar?dl=1
 
 **swlor_tga_ip**: https://www.dropbox.com/s/pldy66gy521lfkk/swlor_tga_ip.rar?dl=1
 
