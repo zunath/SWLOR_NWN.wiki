@@ -51,4 +51,38 @@ Hak files go inside your hak folder. Tlk file goes inside your tlk folder. These
 
 The base module can be found here: https://github.com/zunath/SWLOR_NWN/raw/master/SWLOR.Game.Server/ServerFiles/Star%20Wars%20LOR.mod
 
+If you are updating your haks and using an older module, ensure that your hak order is as follows:
+
+swlor_2da
+swlor_dds
+swlor_dwk
+swlor_gui
+swlor_ini
+swlor_itp
+swlor_mdl
+swlor_mdl_p
+swlor_plt
+swlor_pwk
+swlor_set
+swlor_ssf
+swlor_tga
+swlor_tga_ip
+swlor_txi
+swlor_utp
+swlor_wav
+swlor_wok
+cep2_add_doors
+cep2_add_loads
+cep2_add_skies
+cep2_ext_tiles
+cep2_add_tiles1
+cep2_add_tiles2
+cep2_core0
+cep2_core1
+cep2_core2
+cep2_core3
+cep2_core4
+cep2_core5
+cep2_core6
+cep2_core7
 
