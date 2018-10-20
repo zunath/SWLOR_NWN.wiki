@@ -44,7 +44,7 @@ You only need these if you plan on building content in the toolset.
 
 **swlor_wok**: https://www.dropbox.com/s/o9grxe5uu95bowu/swlor_wok.rar?dl=1
 
-**Also required is CEP 2.5 which you can download here**: https://neverwintervault.org/cep
+**Also required is CEP 2.65 which you can download here**: https://neverwintervault.org/cep
 
 
 Hak files go inside your hak folder. Tlk file goes inside your tlk folder. These are found under "My Documents" on Windows.
