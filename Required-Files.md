@@ -1,3 +1,9 @@
+## Are you a player?
+
+This documentation is intended for builders and developers. If you just want to play, you can subscribe to the project on Steam here: https://steamcommunity.com/sharedfiles/filedetails/?id=1541349455
+
+You only need these if you plan on opening either module in the toolset. For all other scenarios, just subscribe on Steam to get automatic updates.
+
 ## Main Module and Builder Module
 
 There are two modules in the project. The first one is the main module, named "Star Wars LOR.mod". This is the one used for the server. The second module is the builder module, named "Star Wars LOR - Builder Module.mod".
@@ -7,10 +13,6 @@ The builder module is only necessary if you want to build areas. For everything 
 https://github.com/zunath/SWLOR_NWN/tree/master/SWLOR.Game.Server/ServerFiles
 
 ## Required Hakpaks and TLK file
-
-The required hakpak files can be downloaded using the links below. If you just want to play, you can subscribe to the project on Steam here: https://steamcommunity.com/sharedfiles/filedetails/?id=1541349455
-
-You only need these if you plan on opening either module in the toolset. For all other scenarios, just subscribe on Steam to get automatic updates.
 
 HAK files go into your "My Documents/Neverwinter Nights/hak" directory. They DO NOT go into your Steam folders.
 
