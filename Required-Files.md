@@ -1,10 +1,20 @@
-The latest module and builder module can always be found in the repository, here: https://github.com/zunath/SWLOR_NWN/tree/master/SWLOR.Game.Server/ServerFiles
+## Main Module and Builder Module
+
+There are two modules in the project. The first one is the main module, named "Star Wars LOR.mod". This is the one used for the server. The second module is the builder module, named "Star Wars LOR - Builder Module.mod".
 
 The builder module is only necessary if you want to build areas. For everything else, just use the regular module.
 
-The required hakpak files can be downloaded using the links below. If you just want to play, you can use the new NWSync feature inside NWN. Simply connect to the server and the files will download automatically.
+https://github.com/zunath/SWLOR_NWN/tree/master/SWLOR.Game.Server/ServerFiles
 
-You only need these if you plan on building content in the toolset.
+## Required Hakpaks and TLK file
+
+The required hakpak files can be downloaded using the links below. If you just want to play, you can subscribe to the project on Steam here: https://steamcommunity.com/sharedfiles/filedetails/?id=1541349455
+
+You only need these if you plan on opening either module in the toolset. For all other scenarios, just subscribe on Steam to get automatic updates.
+
+HAK files go into your "My Documents/Neverwinter Nights/hak" directory. They DO NOT go into your Steam folders.
+
+The TLK file goes into your "My Documents/Neverwinter Nights/tlk directory. If this folder does not exist simply create it! It DOES NOT go into your steam folders.
 
 **swlor_2da**: https://www.dropbox.com/s/x4ew549lrnavmek/swlor_2da.rar?dl=1
 
@@ -47,9 +57,7 @@ You only need these if you plan on building content in the toolset.
 **Also required is CEP 2.65 which you can download here**: https://neverwintervault.org/cep
 
 
-Hak files go inside your hak folder. Tlk file goes inside your tlk folder. These are found under "My Documents" on Windows.
-
-The base module can be found here: https://github.com/zunath/SWLOR_NWN/raw/master/SWLOR.Game.Server/ServerFiles/Star%20Wars%20LOR.mod
+## Updating old modules & the hak order
 
 If you are updating your haks and using an older module, ensure that your hak order is as follows:
 
