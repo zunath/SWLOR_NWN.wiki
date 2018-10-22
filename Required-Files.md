@@ -61,67 +61,67 @@ The TLK file goes into your "My Documents/Neverwinter Nights/tlk directory. If t
 
 If you are updating your haks and using an older module, ensure that your hak order is as follows:
 
-swlor_2da
+1. swlor_2da
 
-swlor_dds
+1. swlor_dds
 
-swlor_dwk
+1. swlor_dwk
 
-swlor_gui
+1. swlor_gui
 
-swlor_ini
+1. swlor_ini
 
-swlor_itp
+1. swlor_itp
 
-swlor_mdl
+1. swlor_mdl
 
-swlor_mdl_p
+1. swlor_mdl_p
 
-swlor_plt
+1. swlor_plt
 
-swlor_pwk
+1. swlor_pwk
 
-swlor_set
+1. swlor_set
 
-swlor_ssf
+1. swlor_ssf
 
-swlor_tga
+1. swlor_tga
 
-swlor_tga_ip
+1. swlor_tga_ip
 
-swlor_txi
+1. swlor_txi
 
-swlor_utp
+1. swlor_utp
 
-swlor_wav
+1. swlor_wav
 
-swlor_wok
+1. swlor_wok
 
-cep2_add_doors
+1. cep2_add_doors
 
-cep2_add_loads
+1. cep2_add_loads
 
-cep2_add_skies
+1. cep2_add_skies
 
-cep2_ext_tiles
+1. cep2_ext_tiles
 
-cep2_add_tiles1
+1. cep2_add_tiles1
 
-cep2_add_tiles2
+1. cep2_add_tiles2
 
-cep2_core0
+1. cep2_core0
 
-cep2_core1
+1. cep2_core1
 
-cep2_core2
+1. cep2_core2
 
-cep2_core3
+1. cep2_core3
 
-cep2_core4
+1. cep2_core4
 
-cep2_core5
+1. cep2_core5
 
-cep2_core6
+1. cep2_core6
 
-cep2_core7
+1. cep2_core7
 
