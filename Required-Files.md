@@ -2,7 +2,7 @@
 
 This documentation is intended for builders and developers. If you just want to play, you can subscribe to the project on Steam here: https://steamcommunity.com/sharedfiles/filedetails/?id=1541349455
 
-You only need these if you plan on opening either module in the toolset. For all other scenarios, just subscribe on Steam to get automatic updates.
+You only need these if you plan on opening either module in the toolset or you don't use Steam. For all other scenarios, just subscribe on Steam to get automatic updates.
 
 ## Main Module and Builder Module
 
@@ -17,6 +17,8 @@ https://github.com/zunath/SWLOR_NWN/tree/master/SWLOR.Game.Server/ServerFiles
 HAK files go into your "My Documents/Neverwinter Nights/hak" directory. They DO NOT go into your Steam folders.
 
 The TLK file goes into your "My Documents/Neverwinter Nights/tlk directory. If this folder does not exist simply create it! It DOES NOT go into your steam folders.
+
+**FULL PACKAGE - Last Updated 2018-10-26**: https://www.dropbox.com/s/t1rgz4q7wzsvvcz/SWLOR%20Haks%20-%20Full%20Package%202018-10-26.rar?dl=1
 
 **swlor_2da**: https://www.dropbox.com/s/x4ew549lrnavmek/swlor_2da.rar?dl=1
 
