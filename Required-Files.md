@@ -2,7 +2,7 @@
 
 This documentation is intended for builders and developers. If you just want to play, you can subscribe to the project on Steam here: https://steamcommunity.com/sharedfiles/filedetails/?id=1541349455
 
-You only need these if you plan on opening either module in the toolset or you don't use Steam. For all other scenarios, just subscribe on Steam to get automatic updates.
+You only need these if you plan on opening either module in the toolset, you don't use Steam, or you have problems with getting the files from Steam. For all other scenarios, just subscribe on Steam to get automatic updates.
 
 ## Main Module and Builder Module
 
