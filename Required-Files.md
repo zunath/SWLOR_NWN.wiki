@@ -18,8 +18,6 @@ HAK files go into your "My Documents/Neverwinter Nights/hak" directory. They DO 
 
 The TLK file goes into your "My Documents/Neverwinter Nights/tlk directory. If this folder does not exist simply create it! It DOES NOT go into your steam folders.
 
-**FULL PACKAGE - Last Updated 2018-10-26**: https://www.dropbox.com/s/t1rgz4q7wzsvvcz/SWLOR%20Haks%20-%20Full%20Package%202018-10-26.rar?dl=1
-
 **swlor_2da**: https://www.dropbox.com/s/x4ew549lrnavmek/swlor_2da.rar?dl=1
 
 **swlor_dds**: https://www.dropbox.com/s/pf82rvc951qpbxj/swlor_dds.rar?dl=1
