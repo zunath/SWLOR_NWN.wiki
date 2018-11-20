@@ -1,8 +1,8 @@
 ## Are you a player?
 
-This documentation is intended for builders and developers. If you just want to play, you can subscribe to the project on Steam here: https://steamcommunity.com/sharedfiles/filedetails/?id=1541349455
+This documentation is intended for builders and developers. If you just want to play, you can just log in to start downloading the files!
 
-You only need these if you plan on opening either module in the toolset, you don't use Steam, or you have problems with getting the files from Steam. For all other scenarios, just subscribe on Steam to get automatic updates.
+You only need these if you plan on opening either module in the toolset. For all other scenarios, just log into the server and start downloading the files using the new NWSync feature.
 
 ## Main Module and Builder Module
 
