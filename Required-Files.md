@@ -18,44 +18,7 @@ HAK files go into your "My Documents/Neverwinter Nights/hak" directory. They DO 
 
 The TLK file goes into your "My Documents/Neverwinter Nights/tlk directory. If this folder does not exist simply create it! It DOES NOT go into your steam folders.
 
-**swlor_2da**: https://www.dropbox.com/s/x4ew549lrnavmek/swlor_2da.rar?dl=1
-
-**swlor_dds**: https://www.dropbox.com/s/pf82rvc951qpbxj/swlor_dds.rar?dl=1
-
-**swlor_dwk**: https://www.dropbox.com/s/wjvr4udvj884e03/swlor_dwk.rar?dl=1
-
-**swlor_gui**: https://www.dropbox.com/s/b6igfvhipqpq6hk/swlor_gui.rar?dl=1
-
-**swlor_ini**: https://www.dropbox.com/s/rk1q10w9fjz3hd2/swlor_ini.rar?dl=1
-
-**swlor_itp**: https://www.dropbox.com/s/5r3aaceruj8j9ez/swlor_itp.rar?dl=1
-
-**swlor_mdl_p**: https://www.dropbox.com/s/k6pj4n2fyau6cdt/swlor_mdl_p.rar?dl=1
-
-**swlor_mdl**: https://www.dropbox.com/s/a2s4bwaxwcj6gpa/swlor_mdl.rar?dl=1
-
-**swlor_plt**: https://www.dropbox.com/s/m3yjbkoig5kbwz9/swlor_plt.rar?dl=1
-
-**swlor_pwk**: https://www.dropbox.com/s/sh4qvqlgjz6m03c/swlor_pwk.rar?dl=1
-
-**swlor_set**: https://www.dropbox.com/s/1qa01qjsgjgs8bp/swlor_set.rar?dl=1
-
-**swlor_ssf**: https://www.dropbox.com/s/h3xaeaejs9d7d80/swlor_ssf.rar?dl=1
-
-**swlor_tga**: https://www.dropbox.com/s/h8aqh5p84uwg4uz/swlor_tga.rar?dl=1
-
-**swlor_tga_ip**: https://www.dropbox.com/s/pldy66gy521lfkk/swlor_tga_ip.rar?dl=1
-
-**swlor_tlk**: https://www.dropbox.com/s/qwovnmpk34zt7dp/swlor_tlk.rar?dl=1
-
-**swlor_txi**: https://www.dropbox.com/s/1zv5hurohswo3k7/swlor_txi.rar?dl=1
-
-**swlor_utp**: https://www.dropbox.com/s/c9hdbnz7mio8yir/swlor_utp.rar?dl=1
-
-**swlor_wav**: https://www.dropbox.com/s/zuf0q973uipkl0x/swlor_wav.rar?dl=1
-
-**swlor_wok**: https://www.dropbox.com/s/o9grxe5uu95bowu/swlor_wok.rar?dl=1
-
+SWLOR Files: https://www.dropbox.com/sh/ckvitqb1k5v07ft/AACHSJdc9MP8qvNm16el-bnWa?dl=0
 **Also required is CEP 2.65 which you can download here**: https://neverwintervault.org/cep
 
 
