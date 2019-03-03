@@ -19,7 +19,6 @@ HAK files go into your "My Documents/Neverwinter Nights/hak" directory. They DO 
 The TLK file goes into your "My Documents/Neverwinter Nights/tlk directory. If this folder does not exist simply create it! It DOES NOT go into your steam folders.
 
 SWLOR Files: https://www.dropbox.com/sh/ckvitqb1k5v07ft/AACHSJdc9MP8qvNm16el-bnWa?dl=0
-**Also required is CEP 2.65 which you can download here**: https://neverwintervault.org/cep
 
 
 ## Updating old modules & the hak order
@@ -42,11 +41,17 @@ If you are updating your haks and using an older module, ensure that your hak or
 
 1. swlor_mdl_p
 
+1. swlor_mtr
+
 1. swlor_plt
+
+1. swlor_portraits
 
 1. swlor_pwk
 
 1. swlor_set
+
+1. swlor_shd
 
 1. swlor_ssf
 
@@ -62,31 +67,31 @@ If you are updating your haks and using an older module, ensure that your hak or
 
 1. swlor_wok
 
-1. cep2_add_doors
+1. swlor_add_doors
 
-1. cep2_add_loads
+1. swlor_add_loads
 
-1. cep2_add_skies
+1. swlor_add_skies
 
-1. cep2_ext_tiles
+1. swlor_ext_tiles
 
-1. cep2_add_tiles1
+1. swlor_add_tiles1
 
-1. cep2_add_tiles2
+1. swlor_add_tiles2
 
-1. cep2_core0
+1. swlor_core0
 
-1. cep2_core1
+1. swlor_core1
 
-1. cep2_core2
+1. swlor_core2
 
-1. cep2_core3
+1. swlor_core3
 
-1. cep2_core4
+1. swlor_core4
 
-1. cep2_core5
+1. swlor_core5
 
-1. cep2_core6
+1. swlor_core6
 
-1. cep2_core7
+1. swlor_core7
 
