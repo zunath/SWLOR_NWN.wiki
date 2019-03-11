@@ -4,13 +4,13 @@ This documentation is intended for builders and developers. If you just want to 
 
 You only need these if you plan on opening either module in the toolset. For all other scenarios, just log into the server and start downloading the files using the new NWSync feature.
 
-## Main Module and Builder Module
+## Getting the module
 
-There are two modules in the project. The first one is the main module, named "Star Wars LOR.mod". This is the one used for the server. The second module is the builder module, named "Star Wars LOR - Builder Module.mod".
-
-The builder module is only necessary if you want to build areas. For everything else, just use the regular module.
+Download the "Star Wars LOR.mod" file from the following link: 
 
 https://github.com/zunath/SWLOR_NWN/tree/master/SWLOR.Game.Server/ServerFiles
+
+Place this mod file in your "My Documents/NeverwinterNights/modules" folder.
 
 ## Required Hakpaks and TLK file
 
