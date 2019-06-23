@@ -8,7 +8,7 @@ You only need these if you plan on opening either module in the toolset. For all
 
 Download the "Star Wars LOR.mod" file from the following link: 
 
-https://github.com/zunath/SWLOR_NWN/blob/rebalancing/SWLOR.Game.Server/ServerFiles/Star%20Wars%20LOR.mod
+https://github.com/zunath/SWLOR_NWN/blob/master/SWLOR.Game.Server/Module/Star%20Wars%20LOR.mod
 
 Place this mod file in your "My Documents/NeverwinterNights/modules" folder.
 
