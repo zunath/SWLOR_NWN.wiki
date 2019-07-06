@@ -10,7 +10,7 @@ Take this example. We set the OnDamage event to "script_1".
 
 ![Step 1](https://i.imgur.com/E70YaCs.png)
 
-**Note: **You won't find "script_1" in the module. This is okay. The server will reach out to the C# code and find it there, instead.
+**Note: ** You won't find "script_1" in the module. This is okay. The server will reach out to the C# code and find it there, instead.
 
 Now that we have the script set, we need to go to the Advanced tab and click on the Variables button near the bottom. This can be found here.
 
@@ -41,7 +41,7 @@ using System;
 using SWLOR.Game.Server.Event.Module;
 using SWLOR.Game.Server.Messaging;
 
-namespace SWLOR.Game.Server.Threading
+namespace SWLOR.Game.Server.MyNamespace
 {
     public static class Testing
     {
