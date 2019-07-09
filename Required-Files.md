@@ -18,7 +18,7 @@ HAK files go into your "My Documents/Neverwinter Nights/hak" directory. They DO 
 
 The TLK file goes into your "My Documents/Neverwinter Nights/tlk directory. If this folder does not exist simply create it! It DOES NOT go into your steam folders.
 
-SWLOR Files: https://www.dropbox.com/sh/ckvitqb1k5v07ft/AACHSJdc9MP8qvNm16el-bnWa?dl=0
+SWLOR Files: https://starwarsnwn.com/Download/Index/3
 
 
 ## Updating old modules & the hak order
