@@ -50,7 +50,7 @@ Extract these files to the mono folder of where you set up the run script. By de
 
 The latest module can be found here: https://github.com/zunath/SWLOR_NWN/blob/2019-06-23/SWLOR.Game.Server/Module/Star%20Wars%20LOR.mod  Extract this to the "modules" folder.
 
-The latest haks and TLK can be found here: https://www.dropbox.com/sh/ckvitqb1k5v07ft/AACHSJdc9MP8qvNm16el-bnWa?dl=0  Extract the hak files to the "hak" folder and the tlk file to the "tlk" folder. Create any folders that are missing.
+The latest haks and TLK can be found here: https://starwarsnwn.com/downloads  Extract the hak files to the "hak" folder and the tlk file to the "tlk" folder. Create any folders that are missing.
 
 # Step 6 - Run the server!
 
