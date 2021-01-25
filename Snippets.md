@@ -37,3 +37,4 @@ These commands will be run when a player clicks on a conversation node. For exam
 | action-card-game | DeckLevels | Starts the Triple Triad dialog. Arguments must be numbers between 1 and 10. At least one number must be defined. | 1 5 10 8 |
 | action-open-store | StoreTag | Opens the nearest store matching the specified StoreTag. If StoreTag is not provided, the nearest store will be opened. | myStoreTag |
 | action-give-key-items | KeyItemId | Gives one or more key items to the player. | 32 123 955 |
+| action-teleport | WaypointTag | Teleports the player to a waypoint with the specified tag. | myWaypointTag |
