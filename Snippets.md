@@ -21,7 +21,7 @@ These commands will show or a hide a node based on the outcome of the snippet. F
 | condition-has-quest | QuestId | Displays the node if player has a quest. | myQuestId |
 | condition-on-quest-state | QuestId, StateNumber | Displays the node if player is on any of the specified state numbers. At least one one state number must be specified. | myQuestId 1 3 4 5
 | condition-completed-quest | QuestId | Displays the node if player has completed a quest. | myQuestId |
-| condition-all-key-items | KeyItemId | Displays the node if player has all of the specified key item Ids | 3 43 123
+| condition-all-key-items | KeyItemId | Displays the node if player has all of the specified key item Ids | 3 43 123 |
 
 
 ## Snippet Action List
@@ -35,3 +35,4 @@ These commands will be run when a player clicks on a conversation node. For exam
 | action-request-quest-items | QuestId | Forces player to open a container in which they can place required quest items. | myQuestId |
 | action-card-game | DeckLevels | Starts the Triple Triad dialog. Arguments must be numbers between 1 and 10. At least one number must be defined. | 1 5 10 8 |
 | action-open-store | StoreTag | Opens the nearest store matching the specified StoreTag. If StoreTag is not provided, the nearest store will be opened. | myStoreTag |
+| action-give-key-items | KeyItemId | Gives one or more key items to the player. | 32 123 955 |
