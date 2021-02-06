@@ -18,7 +18,7 @@ For our purposes, we simply need to install Docker from here: https://docs.docke
 
 There are two files you need to download and copy to your NWN directory: docker-compose.yml and swlor.env. By default, that directory should be your "My Documents/Neverwinter Nights" folder.
 
-These can be found here: https://github.com/zunath/SWLOR_NWN/tree/2019-08-23/SWLOR.Game.Server/ServerFiles/Docker
+These can be found here: https://github.com/zunath/SWLOR_NWN/blob/master/SWLOR.Game.Server/ServerFiles/Docker/
 
 # Step 3 - Copy Binaries
 
@@ -28,7 +28,7 @@ Extract these files to the mono folder of where you set up the run script. By de
 
 # Step 4 - Copy Module, Haks, and TLK
 
-The latest module can be found here: https://github.com/zunath/SWLOR_NWN/blob/2019-06-23/SWLOR.Game.Server/Module/Star%20Wars%20LOR.mod  Extract this to the "modules" folder.
+The latest module can be found here: https://github.com/zunath/SWLOR_NWN/blob/master/SWLOR.Game.Server/Module/Star%20Wars%20LOR.mod  Extract this to the "modules" folder.
 
 The latest haks and TLK can be found here: https://starwarsnwn.com/downloads  Extract the hak files to the "hak" folder and the tlk file to the "tlk" folder. Create any folders that are missing.
 
