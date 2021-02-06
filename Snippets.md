@@ -23,7 +23,8 @@ These commands will show or a hide a node based on the outcome of the snippet. F
 | condition-completed-quest | QuestId | Displays the node if player has completed a quest. | myQuestId |
 | condition-all-key-items | KeyItemId | Displays the node if player has all of the specified key item Ids | 3 43 123 |
 | condition-has-completed-tutorial | | Displays the node if player has completed Selan's Request quest in CZ-220. | |
-
+| condition-all-skills | skillId requiredRank | Displays the node if player has the minimum rank in all of the specified skills. | OneHanded 20 Force 10 FirstAid 40 |
+| condition-any-skill | skillId requiredRank | Displays the node if player has the minimum rank in ANY of the specified skills. | OneHanded 20 Force 10 FirstAid 40 |
 
 ## Snippet Action List
 
