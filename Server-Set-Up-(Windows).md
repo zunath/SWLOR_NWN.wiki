@@ -24,7 +24,7 @@ These can be found here: https://github.com/zunath/SWLOR_NWN/blob/master/SWLOR.G
 
 Download the latest binary releases here: https://github.com/zunath/SWLOR_NWN/releases
 
-Extract these files to the mono folder of where you set up the run script. By default this is your "My Documents/Neverwinter Nights" folder. If the mono folder doesn't exist yet, make it.
+Extract these files to the "My Documents/Neverwinter Nights/dotnet" folder. If the dotnet folder doesn't exist yet, make it.
 
 # Step 4 - Copy Module, Haks, and TLK
 
