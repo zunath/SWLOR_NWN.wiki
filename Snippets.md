@@ -25,6 +25,8 @@ These commands will show or a hide a node based on the outcome of the snippet. F
 | condition-has-completed-tutorial | | Displays the node if player has completed Selan's Request quest in CZ-220. | |
 | condition-all-skills | skillId requiredRank | Displays the node if player has the minimum rank in all of the specified skills. | OneHanded 20 Force 10 FirstAid 40 |
 | condition-any-skill | skillId requiredRank | Displays the node if player has the minimum rank in ANY of the specified skills. | OneHanded 20 Force 10 FirstAid 40 |
+| condition-has-faction-standing | factionId amount | Displays the node if player has standing greater than or equal to an amount with a particular faction. | 4 100 |
+| condition-has-faction-points | factionId amount | Displays the node if a player has faction points greater than or equal with a particular faction. | 2 2000 |
 
 ## Snippet Action List
 
@@ -39,3 +41,7 @@ These commands will be run when a player clicks on a conversation node. For exam
 | action-open-store | StoreTag | Opens the nearest store matching the specified StoreTag. If StoreTag is not provided, the nearest store will be opened. | myStoreTag |
 | action-give-key-items | KeyItemId | Gives one or more key items to the player. | 32 123 955 |
 | action-teleport | WaypointTag | Teleports the player to a waypoint with the specified tag. | myWaypointTag |
+| action-give-faction-points | factionId amount | Gives faction points toward a particular faction to a player. | 2 30 |
+| action-take-faction-points | factionId amount | Takes faction points toward a particular faction from a player. | 5 3 |
+| action-give-faction-standing | factionId amount | Gives faction standing toward a particular faction to a player. | 1 15 |
+| action-take-faction-standing | factionId amount | Takes faction standing toward a particular faction from a player. | 6 300 |
