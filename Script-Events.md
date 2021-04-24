@@ -93,6 +93,8 @@ NOTE: Please refer to the NWNX documentation on using these events. The informat
 | ammo_reload_aft | NWNX_ON_ITEM_AMMO_RELOAD_AFTER | |
 | scroll_lrn_bef | NWNX_ON_ITEM_SCROLL_LEARN_BEFORE | |
 | scroll_lrn_aft | NWNX_ON_ITEM_SCROLL_LEARN_AFTER | |
+| item_val_bef | NWNX_ON_VALIDATE_ITEM_EQUIP_BEFORE | |
+| item_val_aft | NWNX_ON_VALIDATE_ITEM_EQUIP_AFTER | |
 | item_eqp_bef | NWNX_ON_ITEM_EQUIP_BEFORE | |
 | item_eqp_aft | NWNX_ON_ITEM_EQUIP_AFTER | |
 | item_uneqp_bef | NWNX_ON_ITEM_UNEQUIP_BEFORE | |
