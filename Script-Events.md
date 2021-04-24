@@ -62,6 +62,7 @@ Todo: A brief explanation of how to hook up events and create a script method.
 | Script | Description | Notes |
 | --- | --- | --- |
 | app_shutdown | Runs when the application shuts down. | Can be useful to ensure any async threads finish or if any final cleanup needs to be done. 
+| item_eqp_bef | Runs after the custom validation of an item (item_eqpval_bef event) | Subject to the same rules as the NWNX_ON_ITEM_EQUIP_BEFORE event in NWNX.
 
 ## NWNX Events
 
@@ -81,8 +82,8 @@ NOTE: Please refer to the NWNX documentation on using these events. The informat
 | stlex_add_aft | NWNX_ON_EXIT_STEALTH_AFTER | |
 | examine_bef | NWNX_ON_EXAMINE_OBJECT_BEFORE | |
 | examine_aft | NWNX_ON_EXAMINE_OBJECT_AFTER | |
-| item_valid_bef | NWNX_ON_VALIDATE_USE_ITEM_BEFORE | |
-| item_valid_aft | NWNX_ON_VALIDATE_USE_ITEM_AFTER | |
+| item_valid_bef | NWNX_ON_VALIDATE_USE_ITEM_BEFORE | | 
+| item_valid_aft | NWNX_ON_VALIDATE_USE_ITEM_AFTER | | 
 | item_use_bef | NWNX_ON_USE_ITEM_BEFORE | |
 | item_use_aft | NWNX_ON_USE_ITEM_AFTER | |
 | inv_open_bef | NWNX_ON_ITEM_INVENTORY_OPEN_BEFORE | |
@@ -93,10 +94,10 @@ NOTE: Please refer to the NWNX documentation on using these events. The informat
 | ammo_reload_aft | NWNX_ON_ITEM_AMMO_RELOAD_AFTER | |
 | scroll_lrn_bef | NWNX_ON_ITEM_SCROLL_LEARN_BEFORE | |
 | scroll_lrn_aft | NWNX_ON_ITEM_SCROLL_LEARN_AFTER | |
-| item_val_bef | NWNX_ON_VALIDATE_ITEM_EQUIP_BEFORE | |
-| item_val_aft | NWNX_ON_VALIDATE_ITEM_EQUIP_AFTER | |
-| item_eqp_bef | NWNX_ON_ITEM_EQUIP_BEFORE | |
-| item_eqp_aft | NWNX_ON_ITEM_EQUIP_AFTER | |
+| item_val_bef | NWNX_ON_VALIDATE_ITEM_EQUIP_BEFORE | | Runs **after** the item equip event, limiting its usefulness
+| item_val_aft | NWNX_ON_VALIDATE_ITEM_EQUIP_AFTER | | Runs **after** the item equip event, limiting its usefulness
+| item_eqpval_bef | NWNX_ON_ITEM_EQUIP_BEFORE | | We use this as a way to validate item equips. If you need to hook the equip event, use item_eqp_bef
+| item_eqpval_aft | NWNX_ON_ITEM_EQUIP_AFTER | | We use this as a way to validate item equips. If you need to hook the equip event, use item_eqp_aft
 | item_uneqp_bef | NWNX_ON_ITEM_UNEQUIP_BEFORE | |
 | item_uneqp_aft | NWNX_ON_ITEM_UNEQUIP_AFTER | |
 | item_dest_bef | NWNX_ON_ITEM_DESTROY_OBJECT_BEFORE | |
