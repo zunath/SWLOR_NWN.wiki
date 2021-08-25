@@ -1,4 +1,4 @@
-The following is a chart displaying the XP required to advance to the next rank. At the max rank, players can continue to gain XP but they will be locked at 1 XP before they would receive a level up. I.E: Players cap at 99999 XP for rank 100.
+The following is a chart displaying the XP required to advance to the next rank. At the max rank, players can continue to gain XP but they will be locked at 1 XP before they would receive a level up. I.E: Players cap at 399,999 XP for rank 100.
 
 Not all skills cap at 100.
 
