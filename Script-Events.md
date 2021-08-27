@@ -24,6 +24,10 @@ Todo: A brief explanation of how to hook up events and create a script method.
 | mod_unequip | Runs when a player unequips an item. | This event is preferable over the NWNX event if you need to get the item being unequipped. If you don't need that, the NWNX event is recommended instead of this one. |
 | mod_unacquire | Runs when a player loses an item. | |
 | mod_user_def | Module's user defined event. | We don't have a use for this. Recommended to avoid using this one. |
+| mod_p_target | Runs when a player targets something with the EnterTargetingMode feature. |  |
+| mod_gui_event | Runs when a player clicks on a particular GUI interface | https://nwnlexicon.com/index.php?title=OnPlayerGuiEvent |
+| mod_tile_event | Runs when surfacemat.2da functions are used. | https://nwnlexicon.com/index.php?title=OnPlayerTileAction |
+| mod_nui_event | Runs when a custom NUI window event is raised. |  |
 
 ## Interval Events
 
