@@ -67,6 +67,7 @@ Todo: A brief explanation of how to hook up events and create a script method.
 | --- | --- | --- |
 | app_shutdown | Runs when the application shuts down. | Can be useful to ensure any async threads finish or if any final cleanup needs to be done. 
 | item_eqp_bef | Runs after the custom validation of an item (item_eqpval_bef event) | Subject to the same rules as the NWNX_ON_ITEM_EQUIP_BEFORE event in NWNX.
+| cache_data | Runs after events are hooked but before module load. | Any time data is being loaded into memory dictionaries, this event should be used. In many cases, calls during module load will reference this data.
 
 ## NWNX Events
 
