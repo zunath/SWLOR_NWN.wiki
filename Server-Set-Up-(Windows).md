@@ -32,6 +32,7 @@ The latest module can be found here: https://github.com/zunath/SWLOR_NWN/blob/ma
 
 The latest haks can be found here: (Choose the Rewrite Haks): https://starwarsnwn.com/downloads  
 The TLK can be found here: https://github.com/zunath/SWLOR_Haks/blob/feature/ffo-rewrite/swlor_tlk.tlk
+
 Extract the hak files to the "hak" folder and the tlk file to the "tlk" folder. Create any folders that are missing.
 
 # Step 5 - Run the server!
