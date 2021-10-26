@@ -22,7 +22,7 @@ These can be found here: https://github.com/zunath/SWLOR_NWN/tree/feature/ffo-re
 
 # Step 3 - Copy Binaries
 
-Download the latest binary releases here: https://github.com/zunath/SWLOR_NWN/releases
+Download the latest binary releases here: https://github.com/zunath/SWLOR_NWN/releases/tag/Prerelease-2021-10-26
 
 Extract these files to the "My Documents/Neverwinter Nights/dotnet" folder. If the dotnet folder doesn't exist yet, make it.
 
