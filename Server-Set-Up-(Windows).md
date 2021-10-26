@@ -30,7 +30,9 @@ Extract these files to the "My Documents/Neverwinter Nights/dotnet" folder. If t
 
 The latest module can be found here: https://github.com/zunath/SWLOR_NWN/blob/master/SWLOR.Game.Server/Module/Star%20Wars%20LOR.mod  Extract this to the "modules" folder.
 
-The latest haks and TLK can be found here: https://starwarsnwn.com/downloads  Extract the hak files to the "hak" folder and the tlk file to the "tlk" folder. Create any folders that are missing.
+The latest haks can be found here: (Choose the Rewrite Haks): https://starwarsnwn.com/downloads  
+The TLK can be found here: https://github.com/zunath/SWLOR_Haks/blob/feature/ffo-rewrite/swlor_tlk.tlk
+Extract the hak files to the "hak" folder and the tlk file to the "tlk" folder. Create any folders that are missing.
 
 # Step 5 - Run the server!
 
