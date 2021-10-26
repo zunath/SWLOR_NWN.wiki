@@ -28,7 +28,7 @@ Extract these files to the "My Documents/Neverwinter Nights/dotnet" folder. If t
 
 # Step 4 - Copy Module, Haks, and TLK
 
-The latest module can be found here: https://github.com/zunath/SWLOR_NWN/blob/master/SWLOR.Game.Server/Module/Star%20Wars%20LOR.mod  Extract this to the "modules" folder.
+The latest module can be found here: https://github.com/zunath/SWLOR_NWN/blob/feature/ffo-rewrite/Module/Star%20Wars%20LOR.mod  Extract this to the "modules" folder.
 
 The latest haks can be found here: (Choose the Rewrite Haks): https://starwarsnwn.com/downloads  
 The TLK can be found here: https://github.com/zunath/SWLOR_Haks/blob/feature/ffo-rewrite/swlor_tlk.tlk
