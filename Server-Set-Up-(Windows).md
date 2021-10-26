@@ -6,7 +6,7 @@ This guide is written assuming you will be using a Windows 10 Pro machine with D
 
 # Prerequisites
 
-* Windows 10 Pro or higher
+* 64 Bit OS. 
 
 # Step 1 - Install Docker
 
@@ -33,6 +33,8 @@ The latest module can be found here: https://github.com/zunath/SWLOR_NWN/blob/ma
 The latest haks and TLK can be found here: https://starwarsnwn.com/downloads  Extract the hak files to the "hak" folder and the tlk file to the "tlk" folder. Create any folders that are missing.
 
 # Step 5 - Run the server!
+
+Open up Docker, head to 'Settings', 'General' and scroll to the bottom. You'll see 'Use Docker Compose V2'. Uncheck this.
 
 You're finally ready to run the server. Open up a command prompt and change the directory (cd) to your NWN directory where you copied the docker-compose.yml and swlor.env files during step 2.
 
