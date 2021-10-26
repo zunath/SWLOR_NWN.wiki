@@ -18,7 +18,7 @@ For our purposes, we simply need to install Docker from here: https://docs.docke
 
 There are two files you need to download and copy to your NWN directory: docker-compose.yml and swlor.env. By default, that directory should be your "My Documents/Neverwinter Nights" folder.
 
-These can be found here: https://github.com/zunath/SWLOR_NWN/blob/master/SWLOR.Game.Server/ServerFiles/Docker/
+These can be found here: https://github.com/zunath/SWLOR_NWN/tree/feature/ffo-rewrite/SWLOR.Game.Server/Docker
 
 # Step 3 - Copy Binaries
 
