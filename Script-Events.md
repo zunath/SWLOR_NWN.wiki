@@ -28,6 +28,7 @@ Todo: A brief explanation of how to hook up events and create a script method.
 | mod_gui_event | Runs when a player clicks on a particular GUI interface | https://nwnlexicon.com/index.php?title=OnPlayerGuiEvent |
 | mod_tile_event | Runs when surfacemat.2da functions are used. | https://nwnlexicon.com/index.php?title=OnPlayerTileAction |
 | mod_nui_event | Runs when a custom NUI window event is raised. |  |
+| mod_content_chg | Runs once during the preload event only if the module has changed since the last time the server ran. | |
 
 ## Interval Events
 
